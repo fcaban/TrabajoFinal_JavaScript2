@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Fernando Cabanillas" name="author"/>
+<meta content="Refugio de perros en Málaga con mas de 15 de experiencia en rescate, cuidado y adopción de perros" name="description"/>
+<meta content="refugio de perros, adopción, perros en adopción, protectora, Patitas, animales, quiénes somos" name="keywords"/>
+<title>Contacta con Nosotros</title>
+<link href="../css/estilos.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/></head>
+<body>
+<header>
+<div class="branding">
+<a href="../index.html"><img alt="logo de empresa" class="logo" height="1024" src="../images/patitas.jpg" width="1024"/></a>
+<a href="../index.html"><h1>Patitas</h1></a>
+</div>
+<nav><ul><li><a class="enlace" href="../index.html">Inicio</a></li><li><a class="enlace" href="galeria.html">Nuestras Patitas</a></li><li><a class="enlace" href="contacto.html">Contacta con Nosotros</a></li><li><a class="enlace" href="presupuesto.html">Adopta</a></li><li><a class="enlace" href="aviso-legal.html">Aviso legal</a></li></ul></nav>
+</header>
+<!-- Sección de contacto -->
+<main class="contacto">
+<!-- Enlace a la página de adopción-->
+<a class="enlace" href="presupuesto.html">
+<h2>🐾 Ponte en contacto con nosotros 🐾</h2>
+</a>
+<br/><br/>
+<section class="info-contacto">
+<!-- Bloque con los datos básicos de la empresa -->
+<div class="datos-empresa">
+<h3>Datos de la empresa</h3>
+<p>Nombre: Patitas Refugio Canino</p>
+<p>Dirección: Calle Esperanza 123, Málaga</p>
+<p>Teléfono: +34 600 123 456</p>
+<p>Email: contacto@patitasrefugio.com</p>
+</div>
+<!-- Bloque con una imagen de un mapa de la ubicación del refugio-->
+<div class="mapa">
+<div id="map" style="height:420px;border-radius:12px"></div>
+<h3>Ubicación</h3>
+<img alt="Mapa de ubicación del refugio" height="391" src="../images/maps.1.png" width="500"/>
+</div>
+</section>
+</main>
+<footer>
+<div class="social-icons">
+<a href="https://mail.google.com/" target="_blank"><img alt="Gmail" src="../images/iconmonstr-gmail-5.svg"/></a>
+<a href="https://instagram.com" target="_blank"><img alt="" src="../images/iconmonstr-instagram-11.svg"/></a>
+<a href="https://facebook.com" target="_blank"><img alt="Facebook" src="../images/iconmonstr-facebook-5.svg"/></a>
+<a href="https://wa.me/" target="_blank"><img alt="WhatsApp" src="../images/iconmonstr-whatsapp-5.svg"/></a>
+</div>
+<div class="company-info">
+<p>Refugio Patitas, Calle Esperanza 123, Málaga</p>
+<a class="avisolegal" href="aviso-legal.html">Aviso legal</a>
+</div>
+</footer>
+<!-- Librerías de Leaflet, plugin de rutas para generar el mapa dinámico -->
+<link href="https://unpkg.com/leaflet/dist/leaflet.css" rel="stylesheet"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- Plugin de Leaflet, RoutingMachine para calcular rutas -->
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.min.js"></script>
+<!-- Script que habilita mapa dinámico -->
+<link href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" rel="stylesheet"/>
+<script src="../js/mapa.js"></script>
+<script src="../js/nav-active.js"></script></body>
+</html>

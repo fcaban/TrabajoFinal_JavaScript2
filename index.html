@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<!-- Configuración básica -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- Metadatos de autor y SEO -->
+<meta content="Fernando Cabanillas" name="author"/>
+<meta content="Refugio de perros en Málaga con más de 15 años de experiencia en rescate, cuidado y adopción de perros" name="description"/>
+<meta content="refugio de perros, adopción, perros en adopción, protectora, Patitas, animales, quiénes somos" name="keywords"/>
+<!-- Título de la página -->
+<title>¿Quiénes somos?</title>
+<!-- Icono de la pestaña -->
+<!-- Enlace al archivo de estilos CSS -->
+<link href="./css/estilos.css" rel="stylesheet"/>
+<link href="./favicon.ico" rel="icon" type="image/x-icon"/></head>
+<body>
+<!-- CABECERA: incluye el logo y la navegación principal -->
+<header>
+<div class="branding">
+<!-- Logo que enlaza a la página de inicio -->
+<a href="index.html"><img alt="logo de empresa" class="logo" height="1024" src="./images/patitas.jpg" width="1024"/></a>
+<a href="index.html"><h1>Patitas</h1></a> <!-- Nombre del refugio -->
+</div>
+<!-- Menú de navegación -->
+<nav><ul><li><a class="enlace" href="index.html">Inicio</a></li><li><a class="enlace" href="views/galeria.html">Nuestras Patitas</a></li><li><a class="enlace" href="views/contacto.html">Contacta con Nosotros</a></li><li><a class="enlace" href="views/presupuesto.html">Adopta</a></li><li><a class="enlace" href="views/aviso-legal.html">Aviso legal</a></li></ul></nav>
+</header>
+<!-- CONTENIDO PRINCIPAL -->
+<main>
+<!-- Sección de introducción -->
+<section class="hero">
+<h2>Adopta, salva una vida</h2>
+<p>En Patitas, cada perro tiene una historia. Tú puedes cambiar su final.</p>
+</section>
+<!-- Sección de presentación -->
+<section class="presentacion">
+<h2>Bienvenidos a Patitas</h2>
+<p>
+           Situados en Málaga y con más de 15 años de experiencia, somos un refugio dedicado al rescate y a la adopción de perros. Conócenos y ayúdanos a darles una nueva oportunidad.
+        </p>
+<p>
+<strong>Haz la diferencia 🐾</strong> y con tu apoyo, podemos seguir rescatando y dándoles un futuro a muchos perros.
+        </p>
+</section>
+<!-- Botón de contacto enlazado -->
+<div class="cta">
+<a class="cta-button" href="views/contacto.html">Contáctanos para adoptar 🐶❤️</a>
+</div>
+<!-- Testimonios de adopciones -->
+<section class="testimonios">
+<h2>Historias con final feliz</h2>
+<article>
+<h3>Lucas y Max</h3>
+<p>"Adoptar a Max cambió nuestras vidas. Gracias a Patitas por todo."</p>
+</article>
+<article>
+<h3>Clara y Luna</h3>
+<p>"Una compañera leal, divertida y tierna. ¡Gracias por unirnos!"</p>
+</article>
+</section>
+<!-- Noticias (carga desde JSON con JS) -->
+<section class="seccion-noticias" id="noticias">
+<h2>Noticias</h2>
+<!-- Estado de carga accesible -->
+<div aria-live="polite" id="noticias-loading">Cargando noticias…</div>
+<!-- Contenedor de tarjetas -->
+<div class="news-list" hidden="" id="news-list"></div>
+<!-- Estado de error -->
+<p class="msg-error" hidden="" id="noticias-error">
+        No se pudieron cargar las noticias. Inténtalo más tarde.
+      </p>
+</section>
+</main>
+<!-- PIE DE PÁGINA: redes sociales y datos de contacto -->
+<footer>
+<!-- Iconos de redes sociales con enlaces -->
+<div class="social-icons">
+<a href="https://mail.google.com/" rel="noopener noreferrer" target="_blank"><img alt="Gmail" src="./images/iconmonstr-gmail-5.svg"/></a>
+<a href="https://instagram.com" rel="noopener noreferrer" target="_blank"><img alt="Instagram" src="./images/iconmonstr-instagram-11.svg"/></a>
+<a href="https://facebook.com" rel="noopener noreferrer" target="_blank"><img alt="Facebook" src="./images/iconmonstr-facebook-5.svg"/></a>
+<a href="https://wa.me/" rel="noopener noreferrer" target="_blank"><img alt="WhatsApp" src="./images/iconmonstr-whatsapp-5.svg"/></a>
+</div>
+<!-- Información de la empresa y enlace legal -->
+<div class="company-info">
+<p>Refugio Patitas, Calle Esperanza 123, Málaga</p>
+<!--Aviso legal -->
+<a class="avisolegal" href="views/aviso-legal.html">Aviso legal</a>
+</div>
+</footer>
+<!-- Scripts (main, noticias) -->
+<script defer="" src="./js/noticias.js"></script>
+<script defer="" src="./js/main.js"></script>
+<script src="./js/nav-active.js"></script></body>
+</html>

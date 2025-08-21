@@ -1,0 +1,23 @@
+[
+  {
+    "titulo": "Nueva camada rescatada",
+    "fecha": "2025-05-12",
+    "imagen": "images/noticia-1.jpeg",
+    "resumen": "Hemos rescatado 6 cachorros en buen estado.",
+    "url": "#"
+  },
+  {
+    "titulo": "Jornada de adopciones en Málaga",
+    "fecha": "2025-04-28",
+    "imagen": "images/noticia-2.jpeg",
+    "resumen": "Más de 20 perros encontraron familia.",
+    "url": "#"
+  },
+  {
+    "titulo": "Nueva clínica colaboradora",
+    "fecha": "2025-03-14",
+    "imagen": "images/noticia-3.jpeg",
+    "resumen": "Firmamos convenio de atención veterinaria.",
+    "url": "#"
+  }
+]

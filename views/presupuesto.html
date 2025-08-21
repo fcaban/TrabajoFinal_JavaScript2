@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Fernando Cabanillas" name="author"/>
+<meta content="Refugio de perros en Málaga con más de 15 años de experiencia en rescate, cuidado y adopción de perros" name="description"/>
+<meta content="refugio de perros, adopción, perros en adopción, protectora, Patitas, animales, quiénes somos" name="keywords"/>
+<title>Adopta</title>
+<link href="../css/estilos.css" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" type="image/x-icon"/></head>
+<body>
+<header>
+<div class="branding">
+<a href="../index.html"><img alt="logo de empresa" class="logo" height="1024" src="../images/patitas.jpg" width="1024"/></a>
+<a href="../index.html"><h1>Patitas</h1></a>
+</div>
+<nav><ul><li><a class="enlace" href="../index.html">Inicio</a></li><li><a class="enlace" href="galeria.html">Nuestras Patitas</a></li><li><a class="enlace" href="contacto.html">Contacta con Nosotros</a></li><li><a class="enlace" href="presupuesto.html">Adopta</a></li><li><a class="enlace" href="aviso-legal.html">Aviso legal</a></li></ul></nav>
+</header>
+<!-- Sección de introducción -->
+<div class="contacta">
+<h2>Háblanos sobre ti</h2>
+<p>
+    ¿Quieres adoptar? <br/>
+    Rellena el formulario y el equipo de Patitas se pondrá en contacto contigo lo antes posible.
+  </p>
+<br/>
+</div>
+<!-- Contenedor principal del formulario -->
+<div class="container">
+<!-- Formulario de contacto para adopción -->
+<form action="#" id="myform" method="get" name="myform" target="_self">
+<ul class="flex-outer">
+<!-- Datos de contacto a rellenar -->
+<li>
+<label for="first-name">Nombre</label>
+<input id="first-name" name="first-name" placeholder="Escriba su nombre" required="" title="Escriba solo letras entre 3 y 15 caracteres" type="text"/>
+</li>
+<li>
+<label for="surname">Apellidos</label>
+<input id="surname" name="surname" placeholder="Escriba sus apellidos" required="" title="Escriba solo letras entre 4 y 40 caracteres" type="text"/>
+</li>
+<li>
+<label for="email">Correo Electrónico</label>
+<input id="email" name="email" placeholder="Introduzca su e-mail" required="" title="Escribe tu correo electrónico" type="email"/>
+</li>
+<li>
+<label for="telephone">Número de teléfono</label>
+<input id="telephone" name="telephone" placeholder="Introduzca su número de teléfono" required="" title="Escribe los 9 números correspondientes" type="tel"/>
+</li>
+<li>
+<label for="edad">Edad</label>
+<input id="edad" maxlength="2" name="edad" placeholder="¿Cuántos años tienes?" required="" title="Introduce una edad de hasta dos cifras" type="text"/>
+</li>
+<!-- Experiencia previa ? -->
+<li class="si-no">
+<p>¿Has tenido mascotas antes?</p>
+<input id="mascotas-si" name="mascotas" type="radio"/>
+<label class="radio-label" for="mascotas-si">Sí</label>
+<input id="mascotas-no" name="mascotas" type="radio"/>
+<label class="radio-label" for="mascotas-no">No</label>
+<div class="detalle-mascota">
+<label for="detalles">Cuéntanos más:</label><br/>
+<textarea cols="40" id="detalles" placeholder="Cuéntanos tu experiencia con mascotas y otros datos de interés" rows="4"></textarea>
+</div>
+</li>
+<!-- Presupuesto (dinámico) -->
+<li>
+<label for="producto">Tipo de trámite</label>
+<select id="producto" required="">
+<option disabled="" selected="" value="">Elige una opción</option>
+<option data-precio="150">Adopción estándar</option>
+<option data-precio="100">Acogida con opción a adopción</option>
+<option data-precio="90">Adopción senior</option>
+</select>
+</li>
+<li>
+<label for="plazo">Plazo (días) para formalizar</label>
+<input id="plazo" max="30" min="1" required="" type="number" value="7"/>
+<small>Bonificación por planificación: ≥7 días 5%, ≥14 días 10%.</small>
+</li>
+<li class="extras">
+<p class="extras-title">Extras</p>
+<div id="extras-list">
+<label><input class="extra" data-precio="120" type="checkbox"/> Esterilización</label>
+<label><input class="extra" data-precio="80" type="checkbox"/> Vacunación y desparasitación</label>
+<label><input class="extra" data-precio="40" type="checkbox"/> Microchip y registro</label>
+<label><input class="extra" data-precio="50" type="checkbox"/> Transporte solidario</label>
+</div>
+</li>
+<!-- Total -->
+<li class="total-estimado">
+<label>Total estimado</label>
+<output id="total">0 €</output>
+</li>
+<li>
+<label><input id="condiciones" required="" type="checkbox"/> Acepto las condiciones de privacidad</label>
+</li>
+<!-- Botones (borrar y enviar) -->
+<li class="liButtons">
+<button type="reset">Borrar</button>
+<button type="submit">Enviar</button>
+</li>
+</ul>
+</form>
+</div>
+<footer>
+<div class="social-icons">
+<a href="https://mail.google.com/" target="_blank"><img alt="Gmail" src="../images/iconmonstr-gmail-5.svg"/></a>
+<a href="https://instagram.com" target="_blank"><img alt="Instagram" src="../images/iconmonstr-instagram-11.svg"/></a>
+<a href="https://facebook.com" target="_blank"><img alt="Facebook" src="../images/iconmonstr-facebook-5.svg"/></a>
+<a href="https://wa.me/" target="_blank"><img alt="WhatsApp" src="../images/iconmonstr-whatsapp-5.svg"/></a>
+</div>
+<div class="company-info">
+<p>Refugio Patitas, Calle Esperanza 123, Málaga</p>
+<a class="avisolegal" href="aviso-legal.html">Aviso legal</a>
+</div>
+</footer>
+<script src="../js/presupuesto.js"></script>
+<script src="../js/nav-active.js"></script></body>
+</html>
